@@ -8,5 +8,5 @@ Osako Company Inc. is a project created by Osaka (ilarpabella13), where I post s
 
 None of Osaka's projects use AI.
 
-aqui eh so uma informacaozinha:
-Eu tenho outra conta, que eh o Osakolindu, se tiver uns coisinhas dele aq, pode ser q eu tenha errado a conta, e provavelmente(PROVAVELMENTE) eu use aquela conta pra uns projetos vibecode, mas eu nao sei ainda, talvez eu so deixe ela aqui pra combinar com a org
+ilarpabella:
+A org trabalhara principalmente com Java e C#(se eu quiser aprender, possa ter com CSS), se voce achou um projeto dahora, pode modificar ele como quiser, fazer umas personalizacoes bonitonas e publicar no seu github(mas me marca, quero ver)
