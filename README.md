@@ -1,5 +1,3 @@
-# Osako Company Inc.
-
   <div align="center">
   <img width="64" height="64" alt="image" position="" src="https://github.com/user-attachments/assets/03691596-66c0-487c-83bb-7b47a03eb13f">
   </div>
